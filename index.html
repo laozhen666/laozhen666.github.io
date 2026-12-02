@@ -172,32 +172,6 @@ google hacki...
           </div>
         
           <div class="post-item group border-b border-b-hacker-color3 ">
-            <a href="/2026/12/02/12%E6%9C%88%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
-              <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
-                12月计划
-              </h2>
-              <p class="post-meta text-hacker-color3 text-sm group-hover:text-white">
-                2026-12-02
-              </p>
-              <p class="post-excerpt text-hacker-color3 group-hover:text-white">
-                12月计划1.C语言集训营130题
-2。数据结构1–10,约12.5个小时
-3.ctfshow做到124，命令执行做完
-4.基础知识部分23–26，38–50约7h
-5.漏洞篇，约6h
-6.ai自动化渗透，约2.6小时，有空的话ai自动化渗透
-7.yakit，这些在学完漏洞篇和自动化渗透之后，没时间就算了
-8.高数学完，并做完每章测试卷,15h左右
-9.英语四级阅读听力方法课,433
-10.英语每日复习150记忆20
-跑步
-这些是课程净时长，感觉不太完的成
-...
-              </p>
-            </a>
-          </div>
-        
-          <div class="post-item group border-b border-b-hacker-color3 ">
             <a href="/2026/11/22/sql%E6%B3%A8%E5%85%A5/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
               <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
                 sql注入
@@ -417,6 +391,34 @@ b...
             </a>
           </div>
         
+          <div class="post-item group border-b border-b-hacker-color3 ">
+            <a href="/2026/10/10/php%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C2/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
+              <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
+                php代码执行2
+              </h2>
+              <p class="post-meta text-hacker-color3 text-sm group-hover:text-white">
+                2026-10-10
+              </p>
+              <p class="post-excerpt text-hacker-color3 group-hover:text-white">
+                eval表示将字符串用php代码执行
+如
+`&amp;lt;?php
+$code = $_POST(&amp;#39;code&amp;#39;);
+eval=$code;
+
+?&amp;gt;`
+在一些场景中服务器发的是GET请求，但是你使用工具必须得换成POST请求，要进行一个转换
+
+比如说如图情况在后边加上？1&amp;#x3D;eval($_POST);
+就是把GET当作一个转接头，让GET请求执行POST命令
+回调函数 &amp;#x3D; 一个被当作参数传给别人的函数，由别人在合适的时机替你调用。这个有很多用法，遇到不会的去看php中文手册
+RCE
+Command指操作系统的命令
+systempassthruexecshell_...
+              </p>
+            </a>
+          </div>
+        
       </div>
       
 
@@ -465,11 +467,6 @@ b...
           <h3 class="text-hacker-color1 font-bold text-lg">Categories</h3>
           <div>
             
-              <a href="https://laozhen666.github.io/categories/学习计划/" class="text-hacker-color3 hover:text-white">
-                学习计划 (1)
-              </a>
-              <br />
-            
               <a href="https://laozhen666.github.io/categories/ctf学习-暂时/" class="text-hacker-color3 hover:text-white">
                 ctf学习(暂时) (9)
               </a>
@@ -505,11 +502,6 @@ b...
           <!-- 标签部分 -->
           <h3 class="text-hacker-color1 font-bold text-lg">Tags</h3>
           <div class="flex flex-wrap justify-start items-center">
-            
-              <a href="https://laozhen666.github.io/tags/学习计划/" class="text-hacker-color3 hover:bg-hacker-hover-color hover:text-white block border border-hacker-color3 hover:border-dotted rounded-sm py-0.5 px-2 mr-4 mb-2">
-                学习计划 <sub>1</sub>
-              </a>
-              <br />
             
               <a href="https://laozhen666.github.io/tags/PHP/" class="text-hacker-color3 hover:bg-hacker-hover-color hover:text-white block border border-hacker-color3 hover:border-dotted rounded-sm py-0.5 px-2 mr-4 mb-2">
                 PHP <sub>8</sub>

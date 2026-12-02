@@ -241,7 +241,7 @@
 <p>脚本 <a target="_blank" rel="noopener" href="https://github.com/chaitanyakrishna/subdomain-enum">https://github.com/chaitanyakrishna/subdomain-enum</a> 收集子域名</p>
 <h4 id="5-4-FOFA搜索子域名"><a href="#5-4-FOFA搜索子域名" class="headerlink" title="5.4 FOFA搜索子域名"></a>5.4 FOFA搜索子域名</h4><p><a target="_blank" rel="noopener" href="https://fofa.info/">https://fofa.info/</a></p>
 <p>语法：<code>domain=&quot;baidu.com&quot;</code></p>
-<p><img src="/images/image-20261202205719597.png" alt="image-20261202205719597"></p>
+<p><img src="/images/src/image-20261202205719597.png" alt="image-20261202205719597"></p>
 <p>提示：以上两种方法无需爆破，查询速度快，需要快速收集资产时可以优先使用，后面再用其他方法补充。</p>
 <h3 id="5-5-空间测绘"><a href="#5-5-空间测绘" class="headerlink" title="5.5 空间测绘"></a>5.5 空间测绘</h3><p>网络空间测绘，用搜索引擎技术来提供交互，让人们可以方便的搜索到网络空间上的设备。相对于现实中使用的地区，用各种测绘方法描述和标注地理位置，用主动或被动探测的方法，来绘制网络空间上设备的网络节点和网络连接关系图，及各设备的画像。</p>
 <pre><code class="language-text">domain=&quot;bilibili.com&quot;
@@ -252,7 +252,7 @@
 <h2 id="6-端口探测"><a href="#6-端口探测" class="headerlink" title="6 端口探测"></a>6 端口探测</h2><p>当确定了目标大概的ip段后，可以先对ip的开放端口进行探测，一些特定服务可能开起在默认端口上，探测开放端口有利于快速收集目标资产，找到目标网站的其他功能站点。</p>
 <p>探测网站的信息：<a target="_blank" rel="noopener" href="https://www.wappalyzer.com/">https://www.wappalyzer.com/</a></p>
 <h3 id="6-1-御剑端口扫描工具"><a href="#6-1-御剑端口扫描工具" class="headerlink" title="6.1 御剑端口扫描工具"></a>6.1 御剑端口扫描工具</h3><p>填入想要扫描的ip段（如果只扫描一个ip，则开始IP和结束IP填一个即可），可以选择不改默认端口列表，也可以选择自己指定端口。</p>
-<p><img src="/images/image-20261202205827545.png" alt="image-20261202205827545"></p>
+<p><img src="/images/src/image-20261202205827545.png" alt="image-20261202205827545"></p>
 <h3 id="6-2-nmap扫描端口和探测端口信息"><a href="#6-2-nmap扫描端口和探测端口信息" class="headerlink" title="6.2 nmap扫描端口和探测端口信息"></a>6.2 nmap扫描端口和探测端口信息</h3><p>常用参数，如：</p>
 <pre><code class="language-bash">nmap -sV 192.168.0.2
 nmap -sT 192.168.0.2
@@ -267,7 +267,7 @@ nmap -sV -A -sC -p 443,8888,80,22,888,8,210,121,117
 <p>来扫描列表中所有的ip。</p>
 <p>Nmap为端口探测最常用的方法，操作方便，输出结果非常直观。</p>
 <h3 id="6-3-在线端口检测"><a href="#6-3-在线端口检测" class="headerlink" title="6.3 在线端口检测"></a>6.3 在线端口检测</h3><p><a target="_blank" rel="noopener" href="http://coolaf.com/tool/port">http://coolaf.com/tool/port</a></p>
-<p><img src="/images/image-20261202205927090.png" alt="image-20261202205927090"></p>
+<p><img src="/images/src/image-20261202205927090.png" alt="image-20261202205927090"></p>
 <h3 id="6-4-渗透端口"><a href="#6-4-渗透端口" class="headerlink" title="6.4 渗透端口"></a>6.4 渗透端口</h3><p>21, 22, 23, 1433, 1521, 3306, 3389, 5432, 5900, 50070, 50030, 50000, 27017, 27018, 11211, 9200, 9300, 7001, 7002, 6379, 5984, 873, 443, 8000-9090, 80-89, 80, 10000, 8888, 8649, 8083, 8080, 8089, 9090, 7778, 7001, 7002, 6082, 5984, 4440, 3312, 3311, 3128, 2601, 2604, 2222, 2082, 2083, 389, 88, 512, 513, 514, 1025, 111, 1521, 445, 135, 139, 53</p>
 <h3 id="6-5-渗透常见端口及对应服务"><a href="#6-5-渗透常见端口及对应服务" class="headerlink" title="6.5 渗透常见端口及对应服务"></a>6.5 渗透常见端口及对应服务</h3><p><strong>1. web类(web漏洞&#x2F;敏感目录)</strong></p>
 <p>第三方通用组件漏洞 struts thinkphp jboss ganglia zabbix</p>
@@ -754,10 +754,10 @@ nmap -sV -A -sC -p 443,8888,80,22,888,8,210,121,117
 <p>注意：很多时候，主站虽然是用了CDN，但子域名可能没有使用CDN，如果主站和子域名在一个ip段中，那么找到子域名的真实ip也是一种途径。</p>
 <h3 id="7-1-多地ping确认是否使用CDN"><a href="#7-1-多地ping确认是否使用CDN" class="headerlink" title="7.1 多地ping确认是否使用CDN"></a>7.1 多地ping确认是否使用CDN</h3><p><a target="_blank" rel="noopener" href="https://ping.chinaz.com/">https://ping.chinaz.com/</a></p>
 <p><a target="_blank" rel="noopener" href="https://ping.aizhan.com/">https://ping.aizhan.com/</a></p>
-<p><img src="/images/image-20261202210033155.png" alt="image-20261202210033155"></p>
+<p><img src="/images/src/image-20261202210033155.png" alt="image-20261202210033155"></p>
 <h3 id="7-2-查询历史DNS解析记录"><a href="#7-2-查询历史DNS解析记录" class="headerlink" title="7.2 查询历史DNS解析记录"></a>7.2 查询历史DNS解析记录</h3><p>在查询到的历史解析记录中，最早的历史解析ip很有可能记录的就是真实ip，快速查找真实IP推荐此方法，但并不是所有网站都能查到。</p>
 <h4 id="7-2-1-微步在线"><a href="#7-2-1-微步在线" class="headerlink" title="7.2.1 微步在线"></a>7.2.1 微步在线</h4><p><a target="_blank" rel="noopener" href="https://x.threatbook.cn/">https://x.threatbook.cn/</a></p>
-<p><img src="/images/image-20261202210222988.png" alt="image-20261202210222988"></p>
+<p><img src="/images/src/image-20261202210222988.png" alt="image-20261202210222988"></p>
 <h3 id="7-3-phpinfo"><a href="#7-3-phpinfo" class="headerlink" title="7.3 phpinfo"></a>7.3 phpinfo</h3><p>如果目标网站存在phpinfo泄漏等，可以在phpinfo中的 <code>SERVER_ADDR</code> 或 <code>$_SERVER[&#39;SERVER_ADDR&#39;]</code> 找到真实ip</p>
 <h3 id="7-4-绕过CDN"><a href="#7-4-绕过CDN" class="headerlink" title="7.4 绕过CDN"></a>7.4 绕过CDN</h3><p>绕过CDN的多种方法具体可以参考 <a target="_blank" rel="noopener" href="https://www.cnblogs.com/qiudabai/p/9763739.html">https://www.cnblogs.com/qiudabai/p/9763739.html</a></p>
 <h2 id="8-旁站和C段"><a href="#8-旁站和C段" class="headerlink" title="8 旁站和C段"></a>8 旁站和C段</h2><p>旁站往往存在业务功能站点，建议先收集已有IP的旁站，再探测C段，确认C段目标后，再在C段的基础上再收集一次旁站。</p>
@@ -800,7 +800,7 @@ nmap -sV -A -sC -p 443,8888,80,22,888,8,210,121,117
 22      --noscripts     不使用脚本扫描
 23
 </code></pre>
-<p><img src="/images/image-20261202210944985.png" alt="image-20261202210944985"></p>
+<p><img src="/images/src/image-20261202210944985.png" alt="image-20261202210944985"></p>
 <h3 id="10-2-网站文件"><a href="#10-2-网站文件" class="headerlink" title="10.2 网站文件"></a>10.2 网站文件</h3><ol>
 <li>robots.txt</li>
 <li>crossdomain.xml</li>
@@ -914,7 +914,7 @@ inurl:example.com &quot;MYSQL_ROOT_PASSWORD:&quot; ext:env OR ext:yml -git
 <h2 id="16-移动资产收集"><a href="#16-移动资产收集" class="headerlink" title="16 移动资产收集"></a>16 移动资产收集</h2><h3 id="16-1-微信小程序支付宝小程序"><a href="#16-1-微信小程序支付宝小程序" class="headerlink" title="16.1 微信小程序支付宝小程序"></a>16.1 微信小程序支付宝小程序</h3><p>现在很多企业都有小程序，可以关注企业的微信公众号或者支付宝小程序，或关注运营相关人员，查看朋友圈，获取小程序。</p>
 <h3 id="16-2-公众号搜索"><a href="#16-2-公众号搜索" class="headerlink" title="16.2 公众号搜索"></a>16.2 公众号搜索</h3><p><strong>公众号搜索</strong></p>
 <p>打开微信搜索 选择公众号</p>
-<p><img src="/images/image-20261202211445097.png" alt="image-20261202211445097"></p>
+<p><img src="/images/src/image-20261202211445097.png" alt="image-20261202211445097"></p>
 <p><strong>企查查</strong></p>
 <p><a target="_blank" rel="noopener" href="https://www.qcc.com/">https://www.qcc.com/</a></p>
 <p>输入某个公司名 查看注册的公众号</p>
