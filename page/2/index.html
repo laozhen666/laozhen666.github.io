@@ -152,6 +152,24 @@
       <div class="w-full">
         
           <div class="post-item group border-b border-b-hacker-color3 ">
+            <a href="/2026/10/09/php%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
+              <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
+                php代码执行
+              </h2>
+              <p class="post-meta text-hacker-color3 text-sm group-hover:text-white">
+                2026-10-09
+              </p>
+              <p class="post-excerpt text-hacker-color3 group-hover:text-white">
+                在php中，有下面6种函数可以执行系统命令· system· passthru· exec· shell_exec· popen· pcntl_exec· 执行运算符 &amp;#96;
+在windows服务器上，我们可以执行windows的系统命令或者程序名称，例如calc、bat、vbs等等在linux&amp;#x2F;unix服务器上，我们可以执行linux的系统命令，例如cat cp nc等等
+今天主要学习到几种php过滤方式以及应对策略，介绍一下
+1.替换过滤比如说把cat，替换成空格，我们就不能执行cat操作此时我们可以使用tac或者是双写cat像这样：cacatt这样过滤后就是cat
+2.过滤...
+              </p>
+            </a>
+          </div>
+        
+          <div class="post-item group border-b border-b-hacker-color3 ">
             <a href="/2026/10/09/git%E6%B3%84%E9%9C%B2%E4%B8%8Erobots%E6%B3%84%E9%9C%B2/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
               <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
                 git泄露与robots泄露
@@ -219,6 +237,11 @@ User-agent: *Disallow: &amp;#x2F;admin&amp;#x2F;Disallow: &amp;#x2F;backup&amp;#
           <h3 class="text-hacker-color1 font-bold text-lg">Categories</h3>
           <div>
             
+              <a href="http://example.com/categories/学习计划/" class="text-hacker-color3 hover:text-white">
+                学习计划 (1)
+              </a>
+              <br />
+            
               <a href="http://example.com/categories/ctf学习-暂时/" class="text-hacker-color3 hover:text-white">
                 ctf学习(暂时) (9)
               </a>
@@ -254,6 +277,11 @@ User-agent: *Disallow: &amp;#x2F;admin&amp;#x2F;Disallow: &amp;#x2F;backup&amp;#
           <!-- 标签部分 -->
           <h3 class="text-hacker-color1 font-bold text-lg">Tags</h3>
           <div class="flex flex-wrap justify-start items-center">
+            
+              <a href="http://example.com/tags/学习计划/" class="text-hacker-color3 hover:bg-hacker-hover-color hover:text-white block border border-hacker-color3 hover:border-dotted rounded-sm py-0.5 px-2 mr-4 mb-2">
+                学习计划 <sub>1</sub>
+              </a>
+              <br />
             
               <a href="http://example.com/tags/PHP/" class="text-hacker-color3 hover:bg-hacker-hover-color hover:text-white block border border-hacker-color3 hover:border-dotted rounded-sm py-0.5 px-2 mr-4 mb-2">
                 PHP <sub>8</sub>
