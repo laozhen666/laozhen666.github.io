@@ -152,6 +152,34 @@
       <div class="w-full">
         
           <div class="post-item group border-b border-b-hacker-color3 ">
+            <a href="/2026/10/10/php%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C2/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
+              <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
+                php代码执行2
+              </h2>
+              <p class="post-meta text-hacker-color3 text-sm group-hover:text-white">
+                2026-10-10
+              </p>
+              <p class="post-excerpt text-hacker-color3 group-hover:text-white">
+                eval表示将字符串用php代码执行
+如
+`&amp;lt;?php
+$code = $_POST(&amp;#39;code&amp;#39;);
+eval=$code;
+
+?&amp;gt;`
+在一些场景中服务器发的是GET请求，但是你使用工具必须得换成POST请求，要进行一个转换
+
+比如说如图情况在后边加上？1&amp;#x3D;eval($_POST);
+就是把GET当作一个转接头，让GET请求执行POST命令
+回调函数 &amp;#x3D; 一个被当作参数传给别人的函数，由别人在合适的时机替你调用。这个有很多用法，遇到不会的去看php中文手册
+RCE
+Command指操作系统的命令
+systempassthruexecshell_...
+              </p>
+            </a>
+          </div>
+        
+          <div class="post-item group border-b border-b-hacker-color3 ">
             <a href="/2026/10/09/php%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
               <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
                 php代码执行
@@ -248,7 +276,7 @@ User-agent: *Disallow: &amp;#x2F;admin&amp;#x2F;Disallow: &amp;#x2F;backup&amp;#
               <br />
             
               <a href="http://example.com/categories/web学习/" class="text-hacker-color3 hover:text-white">
-                web学习 (1)
+                web学习 (2)
               </a>
               <br />
             
@@ -285,6 +313,11 @@ User-agent: *Disallow: &amp;#x2F;admin&amp;#x2F;Disallow: &amp;#x2F;backup&amp;#
             
               <a href="http://example.com/tags/PHP/" class="text-hacker-color3 hover:bg-hacker-hover-color hover:text-white block border border-hacker-color3 hover:border-dotted rounded-sm py-0.5 px-2 mr-4 mb-2">
                 PHP <sub>8</sub>
+              </a>
+              <br />
+            
+              <a href="http://example.com/tags/SRC/" class="text-hacker-color3 hover:bg-hacker-hover-color hover:text-white block border border-hacker-color3 hover:border-dotted rounded-sm py-0.5 px-2 mr-4 mb-2">
+                SRC <sub>1</sub>
               </a>
               <br />
             

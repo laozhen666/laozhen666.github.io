@@ -177,6 +177,26 @@
           </div>
         
           <div class="post-item group border-b border-b-hacker-color3 ">
+            <a href="/2026/12/02/SRC%E4%BF%A1%E6%81%AF%E6%94%B6%E9%9B%86%E7%AF%87/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
+              <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
+                SRC信息收集
+              </h2>
+              <p class="post-meta text-hacker-color3 text-sm group-hover:text-white">
+                2026-12-02
+              </p>
+              <p class="post-excerpt text-hacker-color3 group-hover:text-white">
+                SRC信息收集1 简介信息收集是渗透测试的前期主要工作，是非常重要的环节，收集足够多的信息才能方便接下来的测试，信息收集主要是收集网站的域名信息、子域名信息、目标网站信息、目标网站真实IP、敏感&amp;#x2F;目录文件、开放端口和中间件信息等等，通过各种渠道和手段尽可能收集到多的关于这个站点的信息，有助于我们更多的去寻找渗透点，突破口。
+2 信息收集的分类
+服务器的相关信息（真实ip，系统类型，版本，开放端口，WAF等）
+网站指纹识别（包括，cms，cdn，证书等）dns记录
+whois信息，姓名，备案，邮箱，电话反查（邮箱丢社工库，社工准备等）
+子域名收集，旁站，C段等
+google hacki...
+              </p>
+            </a>
+          </div>
+        
+          <div class="post-item group border-b border-b-hacker-color3 ">
             <a href="/2026/11/22/sql%E6%B3%A8%E5%85%A5/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
               <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
                 sql注入
@@ -396,34 +416,6 @@ b...
             </a>
           </div>
         
-          <div class="post-item group border-b border-b-hacker-color3 ">
-            <a href="/2026/10/10/php%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C2/" class="block py-2 px-8 group-hover:bg-hacker-hover-color space-y-4">
-              <h2 class="post-title text-hacker-color1 group-hover:text-white font-bold text-2xl">
-                php代码执行2
-              </h2>
-              <p class="post-meta text-hacker-color3 text-sm group-hover:text-white">
-                2026-10-10
-              </p>
-              <p class="post-excerpt text-hacker-color3 group-hover:text-white">
-                eval表示将字符串用php代码执行
-如
-`&amp;lt;?php
-$code = $_POST(&amp;#39;code&amp;#39;);
-eval=$code;
-
-?&amp;gt;`
-在一些场景中服务器发的是GET请求，但是你使用工具必须得换成POST请求，要进行一个转换
-
-比如说如图情况在后边加上？1&amp;#x3D;eval($_POST);
-就是把GET当作一个转接头，让GET请求执行POST命令
-回调函数 &amp;#x3D; 一个被当作参数传给别人的函数，由别人在合适的时机替你调用。这个有很多用法，遇到不会的去看php中文手册
-RCE
-Command指操作系统的命令
-systempassthruexecshell_...
-              </p>
-            </a>
-          </div>
-        
       </div>
       
 
@@ -483,7 +475,7 @@ systempassthruexecshell_...
               <br />
             
               <a href="http://example.com/categories/web学习/" class="text-hacker-color3 hover:text-white">
-                web学习 (1)
+                web学习 (2)
               </a>
               <br />
             
@@ -520,6 +512,11 @@ systempassthruexecshell_...
             
               <a href="http://example.com/tags/PHP/" class="text-hacker-color3 hover:bg-hacker-hover-color hover:text-white block border border-hacker-color3 hover:border-dotted rounded-sm py-0.5 px-2 mr-4 mb-2">
                 PHP <sub>8</sub>
+              </a>
+              <br />
+            
+              <a href="http://example.com/tags/SRC/" class="text-hacker-color3 hover:bg-hacker-hover-color hover:text-white block border border-hacker-color3 hover:border-dotted rounded-sm py-0.5 px-2 mr-4 mb-2">
+                SRC <sub>1</sub>
               </a>
               <br />
             
